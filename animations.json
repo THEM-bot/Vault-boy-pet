@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "atlas": {
+    "file": "spritesheet.webp",
+    "width": 1536,
+    "height": 1872,
+    "columns": 8,
+    "rows": 9,
+    "cellWidth": 192,
+    "cellHeight": 208,
+    "transparent": true
+  },
+  "states": {
+    "idle": {
+      "row": 0,
+      "frameCount": 6,
+      "durationsMs": [280, 110, 110, 140, 140, 320],
+      "loop": true
+    },
+    "moveRight": {
+      "row": 1,
+      "frameCount": 8,
+      "durationsMs": [120, 120, 120, 120, 120, 120, 120, 220],
+      "loop": true
+    },
+    "moveLeft": {
+      "row": 2,
+      "frameCount": 8,
+      "durationsMs": [120, 120, 120, 120, 120, 120, 120, 220],
+      "loop": true
+    },
+    "waving": {
+      "row": 3,
+      "frameCount": 4,
+      "durationsMs": [140, 140, 140, 280],
+      "loop": true
+    },
+    "failed": {
+      "row": 5,
+      "frameCount": 8,
+      "durationsMs": [140, 140, 140, 140, 140, 140, 140, 240],
+      "loop": true
+    },
+    "waiting": {
+      "row": 6,
+      "frameCount": 6,
+      "durationsMs": [150, 150, 150, 150, 150, 260],
+      "loop": true
+    },
+    "runningTask": {
+      "row": 7,
+      "frameCount": 6,
+      "durationsMs": [120, 120, 120, 120, 120, 220],
+      "loop": true
+    },
+    "review": {
+      "row": 8,
+      "frameCount": 6,
+      "durationsMs": [150, 150, 150, 150, 150, 280],
+      "loop": true
+    }
+  },
+  "triggers": {
+    "default": "idle",
+    "pointerEnter": "waiting",
+    "pointerLeave": "idle",
+    "dragRight": "moveRight",
+    "dragLeft": "moveLeft",
+    "greeting": "waving",
+    "taskFailed": "failed",
+    "needsInput": "waiting",
+    "taskRunning": "runningTask",
+    "taskReview": "review"
+  },
+  "notes": {
+    "row4": "Reserved compatibility row. It contains a five-frame waiting variant; there is no jumping action.",
+    "speed": "The artwork uses repeated held poses to produce the approved slower visual cadence. Do not deduplicate visually identical frames."
+  }
+}

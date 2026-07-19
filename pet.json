@@ -1,0 +1,7 @@
+{
+  "id": "vault-boy",
+  "displayName": "Vault Boy",
+  "description": "A cheerful retro-futuristic Vault Boy desktop companion.",
+  "spritesheet": "spritesheet.webp",
+  "animations": "animations.json"
+}
